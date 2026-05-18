@@ -1,0 +1,17 @@
+# Install with:  pip install -r requirements.txt
+
+pandas
+numpy
+matplotlib
+seaborn
+requests
+beautifulsoup4
+lxml
+jupyter
+nbconvert
+
+# Dashboard
+streamlit
+plotly
+
+
